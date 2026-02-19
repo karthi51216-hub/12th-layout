@@ -1,0 +1,215 @@
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HopeHands Foundation - Donate</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="donate.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <span class="dot"></span>
+        <a href="home.html"><span>HopeHands Foundation</span></a>
+      </a>
+
+      <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="causes.html">Causes</a>
+        <a class="active" href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="donate.html"><button class="btn btn-donate"> Donate Now</button></a>
+    </div>
+  </header>
+
+  <!-- CONTENT -->
+  <main id="donate" class="container main">
+    <h1 class="title">Make a Difference Today</h1>
+    <p class="subtitle">
+      Your generous donation will help us continue our mission to support communities in need.
+      Choose an amount below or enter a custom amount to make a secure donation.
+    </p>
+
+    <div class="grid">
+      <!-- LEFT -->
+      <section class="left">
+        <h2 class="section-title">Donor Information</h2>
+
+        <div class="field">
+          <input id="name" type="text" placeholder="Name" />
+        </div>
+        <div class="field">
+          <input id="email" type="email" placeholder="Email" />
+        </div>
+        <div class="field">
+          <input id="address" type="text" placeholder="Address" />
+        </div>
+
+        <h2 class="section-title mt-28">Select Donation Amount</h2>
+
+        <div class="amounts">
+          <button class="chip" data-amount="500">₹500</button>
+          <button class="chip" data-amount="1000">₹1000</button>
+          <button class="chip" data-amount="2000">₹2000</button>
+          <button class="chip" data-amount="custom">Custom</button>
+        </div>
+
+        <div id="customWrap" class="field custom hidden">
+          <input id="customAmount" type="number" inputmode="numeric" min="1" placeholder="Enter custom amount (₹)" />
+        </div>
+
+        <div class="field select">
+          <select id="cause">
+            <option value="" selected>Select a Cause</option>
+            <option value="education">Healthcare for children</option>
+            <option value="food">Education for all</option>
+            <option value="health">Poverty Relief</option>
+            <option value="women">Enviornmental regrowth</option>
+          </select>
+          <span class="select__chev" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </section>
+
+      <!-- RIGHT -->
+      <aside class="right">
+        <button id="donateBtn" class="btn btn--cta">Donate Securely</button>
+        <p class="note">Your donation is safe with us. We use secure payment processing.</p>
+
+        <div id="result" class="result hidden" role="status" aria-live="polite"></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+
+    <div class="social">
+      <a href="#" aria-label="Twitter">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M20 7.5c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.5-1.8-.6.4-1.3.7-2 .9a3.2 3.2 0 0 0-5.5 2.2c0 .2 0 .5.1.7A9 9 0 0 1 4.1 6.1a3.2 3.2 0 0 0 1 4.3c-.5 0-1-.2-1.5-.4 0 1.5 1.1 2.9 2.7 3.2-.4.1-.8.1-1.2.1-.3 0-.6 0-.9-.1.6 1.4 2 2.4 3.6 2.4A6.5 6.5 0 0 1 4 17.9 9.1 9.1 0 0 0 18.2 10c0-.1 0-.3 0-.4.6-.4 1.2-1 1.6-1.6Z" stroke="currentColor" stroke-width="1.4"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M14 8h2V5h-2c-2 0-4 1.5-4 4v2H8v3h2v6h3v-6h2.3l.7-3H13V9c0-.7.3-1 1-1Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M17.5 6.5h.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </a>
+        <a href="#" aria-label="Instagram">⌁</a>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2024 HopeHands Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+const chips = document.querySelectorAll(".chip");
+const customWrap = document.getElementById("customWrap");
+const customAmount = document.getElementById("customAmount");
+
+let selectedAmount = null;
+
+function clearActive(){
+  chips.forEach(c => c.classList.remove("is-active"));
+}
+
+chips.forEach(chip => {
+  chip.addEventListener("click", () => {
+    const val = chip.dataset.amount;
+
+    clearActive();
+    chip.classList.add("is-active");
+
+    if(val === "custom"){
+      customWrap.classList.remove("hidden");
+      customAmount.focus();
+      selectedAmount = "custom";
+    }else{
+      customWrap.classList.add("hidden");
+      customAmount.value = "";
+      selectedAmount = Number(val);
+    }
+  });
+});
+
+// Donate button
+const donateBtn = document.getElementById("donateBtn");
+const result = document.getElementById("result");
+
+donateBtn.addEventListener("click", () => {
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const address = document.getElementById("address").value.trim();
+  const cause = document.getElementById("cause").value;
+
+  let amount = selectedAmount;
+
+  if(amount === "custom"){
+    amount = Number(customAmount.value);
+  }
+
+  // Simple validation
+  if(!name || !email || !address){
+    showMsg("Please fill Name, Email, and Address.", false);
+    return;
+  }
+  if(!cause){
+    showMsg("Please select a cause.", false);
+    return;
+  }
+  if(!amount || amount <= 0){
+    showMsg("Please select a donation amount.", false);
+    return;
+  }
+
+  showMsg(`Thank you, ${name}! Your donation of ₹${amount} for "${cause}" is ready to process securely. ✅`, true);
+});
+
+function showMsg(message, success){
+  result.classList.remove("hidden");
+  result.textContent = message;
+
+  if(success){
+    result.style.background = "rgba(16,185,129,.12)";
+    result.style.borderColor = "rgba(16,185,129,.35)";
+    result.style.color = "#065f46";
+  }else{
+    result.style.background = "rgba(239,68,68,.10)";
+    result.style.borderColor = "rgba(239,68,68,.35)";
+    result.style.color = "#7f1d1d";
+  }
+}
+
+</script>
+</body>
+</html>
+

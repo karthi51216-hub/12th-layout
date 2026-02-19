@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HopeHands Foundation - Contact</title>
+
+  <!-- Font (close to modern UI look) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+
+
+  <!-- NAV -->
+    <header class="nav">
+      <div class="container navRow">
+        <div class="brand">
+          <span class="brandDot"></span>
+          <a href="home.html"></a><span class="brandText">HopeHands Foundation</span>
+        </div>
+
+        <nav class="menu">
+          <a  href="home.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="causes.html">Causes</a>
+          <a href="donate.html">Donate</a>
+          <a  class="active" href="contact.html">Contact</a>
+        </nav>
+
+        <a class="btn btnPrimary" href="donate.html">Donate Now</a>
+      </div>
+    </header>
+
+  <main>
+
+    <!-- CONTACT TITLE -->
+    <section class="hero">
+      <div class="container">
+        <h2 class="hero__title">Get in Touch With Us</h2>
+
+        <div class="info-cards">
+          <div class="info-card">
+            <span class="icon">✉</span>
+            <span class="info-text">support@hopehands.org</span>
+          </div>
+
+          <div class="info-card">
+            <span class="icon">📞</span>
+            <span class="info-text">+91 98765 43210</span>
+          </div>
+
+          <div class="info-card">
+            <span class="icon">📍</span>
+            <span class="info-text">Chennai, India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP IMAGE -->
+    <section class="map">
+      <div class="container">
+        <div class="map__frame">
+        
+          <img src="map.png" alt="Chennai Map" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT & TRUST -->
+    <section class="support">
+      <div class="container">
+        <h3 class="support__title">Support & Trust</h3>
+        <p class="support__desc">
+          We believe in transparency, trust, and people-powered change. Every volunteer helps us move closer to a better future.
+        </p>
+
+        <div class="pill-row">
+          <button class="pill pill--green">✅ Trusted by Volunteers</button>
+          <button class="pill pill--blue">🤝 Community Support</button>
+          <button class="pill pill--red">❤️ Making a Difference</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__links">
+        <a href="#">About Us</a>
+        <a href="#">Our Programs</a>
+        <a href="#">Volunteer</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+      </div>
+
+        <div class="footer__social">
+        <!-- simple icons (no library) -->
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Twitter">𝕏</a>
+        <a href="#" aria-label="Instagram">⌁</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+      </div>
+
+      <p class="footer__copy">© 2024 HopeHands Foundation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+
+const hamburger = document.getElementById("hamburger");
+const mobile = document.getElementById("mobile");
+
+hamburger.addEventListener("click", () => {
+  const isOpen = mobile.classList.toggle("open");
+  hamburger.setAttribute("aria-expanded", String(isOpen));
+});
+
+// close menu when clicking a mobile link (optional)
+mobile.addEventListener("click", (e) => {
+  if (e.target.classList.contains("mobile__link") || e.target.classList.contains("btn")) {
+    mobile.classList.remove("open");
+    hamburger.setAttribute("aria-expanded", "false");
+  }
+});
+
+  </script>
+

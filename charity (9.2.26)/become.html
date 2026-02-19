@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>become</title>
+
+
+      <!-- Font (similar clean UI font) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+   <link rel="stylesheet" href="become.css">
+</head>
+<body>
+
+    
+    
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <span class="dot"></span>
+        <span>HopeHands Foundation</span>
+      </a>
+
+      <nav class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="causes.html">Causes</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="donate.html"><button class="btn btn-donate"> Donate Now</button></a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="container hero-wrap">
+    <section class="hero" aria-label="Hero">
+     
+
+      <div class="hero-content">
+        <div>
+          <h1>Be the Change. Become a Volunteer.</h1>
+          <p>
+            Join hands and create a better tomorrow. Whether you have time, skills,
+            or simply a kind heart, your contribution can help transform lives.
+          </p>
+          <button class="btn btn-cta" type="button">Join as a Volunteer</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="section" id="about">
+      <h2 class="title">Volunteer Program Introduction</h2>
+      <p class="desc">
+        At HopeHands Foundation, volunteers are the heart of everything we do. Whether you have free time,
+        skills, or simply a kind heart, your contribution can help us reach those in need. Volunteers make
+        a lasting impact.
+      </p>
+
+      <div class="intro-grid">
+        <div class="intro-img">
+          <!-- Replace with your image -->
+          <img src="Images/Depth 5, Frame 2.jpg" alt="Volunteers" />
+        </div>
+      </div>
+
+      <h3 class="subhead">Ways You Can Help</h3>
+      <div class="ways">
+        <div class="card">
+          <div class="ic1"><i class="fa-solid fa-book"></i></div>
+          <div class="txt1">Education Support</div>
+        </div>
+        <div class="card">
+          <div class="ic2"><i class="fa-solid fa-kit-medical"></i></div>
+          <div class="txt2">Medical Assistance</div>
+        </div>
+        <div class="card">
+          <div class="ic3"><i class="fa-solid fa-bowl-food"></i></div>
+          <div class="txt3">Food Distribution</div>
+        </div>
+        <div class="card">
+          <div class="ic4"><i class="fa-solid fa-people-group"></i></div>
+          <div class="txt4">Event Coordination</div>
+        </div>
+        <div class="card">
+          <div class="ic5"><i class="fa-solid fa-handshake-angle"></i></div>
+          <div class="txt5">On-site Volunteering</div>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="form-wrap" id="contact">
+        <h3 class="form-title">Join Our Volunteer Community</h3>
+
+        <form class="form" id="volForm">
+          <div class="field">
+            <input id="fullName" type="text" placeholder="Full Name" autocomplete="name" />
+          </div>
+
+          <div class="field">
+            <input id="email" type="email" placeholder="Email Address" autocomplete="email" />
+          </div>
+
+          <div class="field">
+            <input id="phone" type="tel" placeholder="Phone Number" autocomplete="tel" />
+          </div>
+
+          <div class="field">
+            <select id="interest">
+              <option value="" selected disabled>Area of Interest</option>
+              <option>Education Support</option>
+              <option>Medical Assistance</option>
+              <option>Food Distribution</option>
+              <option>Event Coordination</option>
+              <option>On-site Volunteering</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <select id="availability">
+              <option value="" selected disabled>Availability</option>
+              <option>Weekends</option>
+              <option>Weekdays (Evening)</option>
+              <option>Weekdays (Daytime)</option>
+              <option>Flexible</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <textarea id="message" placeholder="Message (optional)"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-submit" type="submit">Become a Volunteer</button>
+            <button class="btn btn-outline" type="button" id="clearBtn">Clear</button>
+          </div>
+
+          <div class="hint">
+            We respect your time and privacy. Our team will contact you soon.
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-cols">
+        <div>
+          <h4>About Us</h4>
+          <a href="#about">Our Mission</a>
+          <a href="#about">Our Team</a>
+          <a href="#about">Impact</a>
+        </div>
+        <div>
+          <h4>Our Programs</h4>
+          <a href="#causes">Education</a>
+          <a href="#causes">Health</a>
+          <a href="#causes">Community</a>
+        </div>
+        <div>
+          <h4>Volunteer</h4>
+          <a href="#contact">Join Now</a>
+          <a href="#contact">Guidelines</a>
+          <a href="#contact">FAQs</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="#contact">Get in touch</a>
+          <a href="#donate">Donate</a>
+          <a href="#home">Home</a>
+        </div>
+      </div>
+
+      <div class="social" aria-label="Social icons">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+
+      <div class="copy">© 2026 HopeHands Foundation. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Click/Foucs -> auto fill (input onu ona click panna fill aganum)
+    const demoData = {
+      fullName: "Karthi Raj",
+      email: "karthi@gmail.com",
+      phone: "9876543210",
+      interest: "Event Coordination",
+      availability: "Weekends",
+      message: "I would like to volunteer and support your programs."
+    };
+
+    const fieldsOrder = ["fullName","email","phone","interest","availability","message"];
+    const els = Object.fromEntries(fieldsOrder.map(id => [id, document.getElementById(id)]));
+
+    function fillIfEmpty(id){
+      const el = els[id];
+      if (!el) return;
+
+      // input/textarea
+      if (el.tagName === "INPUT" || el.tagName === "TEXTAREA"){
+        if (!el.value.trim()){
+          el.value = demoData[id] || "";
+        }
+      }
+
+      // select
+      if (el.tagName === "SELECT"){
+        if (!el.value){
+          // find matching option
+          const target = demoData[id];
+          const opt = [...el.options].find(o => o.text === target);
+          if (opt) el.value = opt.text;
+        }
+      }
+    }
+
+    // attach click + focus
+    fieldsOrder.forEach(id => {
+      const el = els[id];
+      ["click","focus"].forEach(evt => el.addEventListener(evt, () => fillIfEmpty(id)));
+    });
+
+    // Form submit
+    document.getElementById("volForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("Thanks! Your volunteer request was submitted ✅");
+    });
+
+    // Clear
+    document.getElementById("clearBtn").addEventListener("click", () => {
+      fieldsOrder.forEach(id => {
+        const el = els[id];
+        if (el.tagName === "SELECT") el.value = "";
+        else el.value = "";
+      });
+    });
+  </script>
+</body>
+</html>
